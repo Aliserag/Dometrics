@@ -369,9 +369,9 @@ const contractData = await domaClient.getTokenRiskData(tokenAddress, tokenIds)
 
 ### Environment Variables
 The following environment variables are configured in `.env.local`:
-- `NEXT_PUBLIC_DOMA_API_KEY` - Doma API key (v1.eac1ac49d73f184e1cfd62248fd0c05fdb06b17d97769fc7ee41c706bebd60d5)
+- `NEXT_PUBLIC_DOMA_API_KEY` - Doma API key (YOUR_DOMA_API_KEY)
 - `DOMA_API_KEY` - Same key for server-side
-- `BASE_SEPOLIA_PRIVATE_KEY` - Deployment wallet (377e1f23dccc8f2c343e626fcb90f4928a2950c7a2e889c218afe2889f529c5d)
+- `BASE_SEPOLIA_PRIVATE_KEY` - Deployment wallet (YOUR_WALLET_PRIVATE_KEY)
 - `NEXT_PUBLIC_WC_PROJECT_ID` - WalletConnect project ID (placeholder: YOUR_PROJECT_ID)
 
 ### Vercel Deployment
